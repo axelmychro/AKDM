@@ -1,0 +1,7 @@
+[SddmGreeterTheme]
+Type=sddm-theme
+Theme-Id=akdm
+MainScript=Main.qml
+QtVersion=6
+
+ConfigFile=configs/default.conf
